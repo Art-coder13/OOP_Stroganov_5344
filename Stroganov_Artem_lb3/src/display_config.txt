@@ -1,0 +1,12 @@
+player.symbol=🤖
+ally.symbol=👽
+enemy.symbol=👾
+factory.symbol=🏭
+wall.symbol=🧱
+forest.symbol=🌲
+swamp.symbol=🟫
+ground.symbol=🟩
+unknown.symbol=⬛
+enemy.highlight.color=1;41
+wall.highlight.color=1;41
+status.highlight.color=1;44

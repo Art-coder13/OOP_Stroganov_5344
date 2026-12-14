@@ -1,0 +1,14 @@
+# Формат: клавиша команда
+w up
+s down
+a left
+d right
+e wait
+h help
+q quit
+f ability
+i item
+v view
+k save
+l load
+m menu
